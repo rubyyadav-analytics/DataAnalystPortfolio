@@ -10,9 +10,33 @@ My previous professional experience is in Quality Analysis and Project Managemen
 
 I'm now transitioning into data analytics and looking forward to applying my technical skills and previous professional experience in a Data Analyst role.
 
-View my CV
+[Ruby Yadav_CV.pdf](https://github.com/user-attachments/files/35908951/Ruby.Yadav_CV.pdf)
+
+**Table of Contents**
+
+  - About Me
+  
+  - Course Projects & Missions
+
+     - Python
+        - Data Structures and Creating Functions in Python 
+        - Exploring and Analyzing Data with Pandas
+        - Exploratory Data Analysis (EDA) with the Sales Dataset using Pandas and Matplotlib_Seaborn
+        - Predicting House Price with Multiple Linear Regression
+  - Education
+     
+  - Contact
 
 **Technical Skills**
+
+**Data Analysis & Visualisation**
+
+  - Excel
+  - Power BI
+  - Data Cleaning
+  - Data Analysis
+  - Data Visualisation
+  - Data Modelling
 
 
 Here are some ideas to get you started:
