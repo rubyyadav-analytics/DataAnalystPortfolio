@@ -1,4 +1,4 @@
-**Hi, I'm Ruby Yadav** 👋
+<img width="4032" height="310" alt="image" src="https://github.com/user-attachments/assets/2ff453bb-c13f-447c-96c5-0a105b17933e" /><img width="4032" height="310" alt="image" src="https://github.com/user-attachments/assets/ebc8f611-7b3d-41c7-aaa6-34a5d34a0673" />**Hi, I'm Ruby Yadav** 👋
 
 **About Me**
 
@@ -21,7 +21,7 @@ I'm now transitioning into data analytics and looking forward to applying my tec
      - Python
         - [Data Structures and Creating Functions in Python](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%201%20-%20Data%20Structures%20and%20Creating%20Functions%20in%20Python.ipynb)
         - [Exploring and Analyzing Data with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb).
-        - [Exploratory Data Analysis (EDA) with the Sales Dataset using Pandas and Matplotlib_Seaborn].(https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20the%20Sales%20Dataset%20using%20Pandas%20and%20Matplotlib_Seaborn.ipynb).
+        - https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20the%20Sales%20Dataset%20using%20Pandas%20and%20Matplotlib_Seaborn.ipynb
         - Predicting House Price with Multiple Linear Regression
   - Education
      
