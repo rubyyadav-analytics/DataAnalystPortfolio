@@ -1,7 +1,19 @@
-## Hi there 👋
+**Hi, I'm Ruby Yadav** 👋
 
-<!--
-**rubyyadav0490-ops/rubyyadav0490-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**About Me**
+
+I'm a Data Analyst based in Dunedin, New Zealand.
+
+I recently completed my Data Analytics studies with Mission Ready, gaining hands-on experience through course-based Missions and projects using SQL, Power BI, Excel, Python, Pandas and Microsoft Fabric.
+
+My previous professional experience is in Quality Analysis and Project Management within the eLearning industry, where I developed strong skills in problem-solving, quality assurance, project coordination and working with client requirements.
+
+I'm now transitioning into data analytics and looking forward to applying my technical skills and previous professional experience in a Data Analyst role.
+
+View my CV
+
+**Technical Skills**
+
 
 Here are some ideas to get you started:
 
