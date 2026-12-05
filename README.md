@@ -1,4 +1,4 @@
-<img width="4032" height="310" alt="image" src="https://github.com/user-attachments/assets/2ff453bb-c13f-447c-96c5-0a105b17933e" /><img width="4032" height="310" alt="image" src="https://github.com/user-attachments/assets/ebc8f611-7b3d-41c7-aaa6-34a5d34a0673" />**Hi, I'm Ruby Yadav** 👋
+**Hi, I'm Ruby Yadav** 👋
 
 **About Me**
 
