@@ -25,6 +25,8 @@ I'm now transitioning into data analytics and looking forward to applying my tec
     - [Sales Dashboard and Data Visualisation](#sales-dashboard-and-data-visualisation)
       - [Overall Sales Performance Dashboard](#overall-sales-performance)
       - [YTD Sales Dashboard](#ytd-performance--comparison)
+- [Education](#education)
+- [Connect With Me](#connect-with-me)
 
 ## Course Projects & Missions
 
@@ -111,3 +113,15 @@ Functions
 **Skills:** Data Modelling, Data Visualization
 
 **Technology:** Azure SQL Database, Power BI, Power Query, DAX
+
+## Education
+
+🎓 **Data Analytics Diploma**  
+Mission Ready HQ | 2026
+
+🎓 **Bachelor of Engineering (Electronics & Telecommunications)**  
+Pune University
+
+## Connect With Me
+
+📫 [LinkedIn](https://www.linkedin.com/in/ruby-yadav-73b89076/)
