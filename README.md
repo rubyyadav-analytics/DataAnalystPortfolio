@@ -39,11 +39,10 @@ I'm now transitioning into data analytics and looking forward to applying my tec
 
   
  ## Course Projects & Missions
-  ---
-
+ 
   These projects were completed as part of my Data Analytics studies and demonstrate the practical application of different data analysis tools and techniques.
   
-  ## Data Structures and Creating Functions in Python**
+  ## Data Structures and Creating Functions in Python
   
   **Code:** [Data Structures and Creating Functions in Python](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%201%20-%20Data%20Structures%20and%20Creating%20Functions%20in%20Python.ipynb)
   
@@ -58,7 +57,7 @@ Functions
 
   **Technology:** Python, Microsoft Fabric
   
-  ## Exploring and Analysing Data with Pandas**
+  ## Exploring and Analysing Data with Pandas
   
   **Code:** [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb)
 
@@ -70,7 +69,7 @@ Functions
 
   **Technology:** Python, Pandas, Microsoft Fabric
 
-  ## Exploratory Data Analysis (EDA) with Pandas**
+  ## Exploratory Data Analysis (EDA) with Pandas
   
   **Code:** [Exploratory Data Analysis (EDA) with Pandas.ipynb](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20Pandas.ipynb)
   
@@ -82,7 +81,7 @@ Functions
 
   **Technology:** Python, Pandas, Matplotlib, Seaborn, Microsoft Fabric
   
-  ## Predicting House Price with Multiple Linear Regression**
+  ## Predicting House Price with Multiple Linear Regression
   
   **Code:** [Predicting House Price with Multiple Linear Regression.ipynb](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%204%20-%20Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression.ipynb)
   
@@ -94,7 +93,7 @@ Functions
 
   **Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, scikit-learn, Microsoft Fabric
 
-  ## Gaming-Data-Analysis**
+  ## Gaming-Data-Analysis
   
   **Code:** [Games - Revenue and Publisher Insights.sql](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Games%20-%20Revenue%20and%20Publisher%20Insights.sql)
 
@@ -106,7 +105,7 @@ Functions
 
   **Technology:** SQL Server
 
-  ## Sales Dashboard and Data Visualisation:**
+  ## Sales Dashboard and Data Visualisation:
 
    **Code:** [Overall Sales and YTD Sales Performance.pbix](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Overall%20Sales%20and%20YTD%20Sales%20Performance.pbix)
   
