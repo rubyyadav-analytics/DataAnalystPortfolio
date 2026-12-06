@@ -11,42 +11,33 @@ My previous professional experience is in Quality Analysis and Project Managemen
 I'm now transitioning into data analytics and looking forward to applying my technical skills and previous professional experience in a Data Analyst role.
 
 📑**Table of Contents**
+---
 
-  - About Me
+   - About Me
   
    - Course Projects & Missions
 
        - Python
-         - [Data Structures and Creating Functions in Python](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%201%20-%20Data%20Structures%20and%20Creating%20Functions%20in%20Python.ipynb)
-         - [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb)
-         - [Exploratory Data Analysis (EDA) with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20Pandas.ipynb)
+         - Data Structures and Creating Functions in Python
+         - Exploring and Analysing Data with Pandas
+         - Exploratory Data Analysis (EDA) with Pandas
          - Predicting House Price with Multiple Linear Regression
   
        - SQL
 
-         - [Gaming-Data-Analysis](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Games%20-%20Revenue%20and%20Publisher%20Insights.sql)
-
+         - Gaming-Data-Analysis
 
        - Power BI
     
          - Sales Dashboard and Data Visualisation
-           
-            - [Overall Sales Performance Dashboard](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Overall_Sales_Performance.png)
-             
-            - [YTD Sales Dashboard](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/YTD%20Performance%20%26%20Comparison.png)
+            - Overall Sales Performance Dashboard
+            - YTD Sales Dashboard
        
   🎓**Education**
      
   📫 **Contact**
 
 🛠️**Technical Skills**
-
-  - Excel
-  - Power BI
-  - Data Cleaning
-  - Data Analysis
-  - Data Visualisation
-  - Data Modelling
 
 
 Here are some ideas to get you started:
@@ -59,4 +50,67 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
+  
+📚**Course Projects & Missions**
+  ---
+
+  These projects were completed as part of my Data Analytics studies and demonstrate the practical application of different data analysis tools and techniques.
+  
+  **Data Structures and Creating Functions in Python**
+  
+  **Code:**
+  
+  **Goal:**
+
+  **Description:**
+
+  **Skills:**
+
+  **Technology:**
+
+  **Results:**
+  
+  **Exploring and Analysing Data with Pandas**
+  
+  **Code:**
+  
+  **Goal:**
+
+  **Description:**
+
+  **Skills:**
+
+  **Technology:**
+
+  **Results:**
+  
+  **Exploratory Data Analysis (EDA) with Pandas**
+  
+  **Code:**
+  
+  **Goal:**
+
+  **Description:**
+
+  **Skills:**
+
+  **Technology:**
+
+  **Results:**
+  
+  **Predicting House Price with Multiple Linear Regression**
+  
+  **Code:**
+  
+  **Goal:**
+
+  **Description:**
+
+  **Skills:**
+
+  **Technology:**
+
+  **Results:**
+
+  
