@@ -59,58 +59,72 @@ Here are some ideas to get you started:
   
   **Data Structures and Creating Functions in Python**
   
-  **Code:**
+  **Code:** [Data Structures and Creating Functions in Python](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%201%20-%20Data%20Structures%20and%20Creating%20Functions%20in%20Python.ipynb)
   
-  **Goal:**
+  **Goal:** To build a foundation in Python by practising core data structures, control structures and functions.
 
-  **Description:**
+  **Description:** Completed a series of Python exercises covering tuples, sets, dictionaries, lists, conditional logic and functions. The exercises focused on accessing and manipulating data, performing basic operations and creating reusable functions.
 
-  **Skills:**
-
-  **Technology:**
-
-  **Results:**
+  **Skills:** Python fundamentals
+Data structures
+Conditional logic
+Functions
   
   **Exploring and Analysing Data with Pandas**
   
-  **Code:**
-  
-  **Goal:**
+  **Code:** [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb)
 
-  **Description:**
+ **Goal:** To perform Exploratory Data Analysis (EDA) and basic data manipulation using Pandas.
 
-  **Skills:**
+  **Description:** The dataset contains information about employees. Performed exploratory data analysis to understand the dataset. Applied various data transformation techniques, including handling missing values, filtering, to identify patterns and investigate relationships within the data.
 
-  **Technology:**
+  **Skills:** Dataframe manipulation, data cleaning, data analysis, data transformation
 
-  **Results:**
-  
+  **Technology:** Python, Pandas
+
   **Exploratory Data Analysis (EDA) with Pandas**
   
-  **Code:**
+  **Code:** [Exploratory Data Analysis (EDA) with Pandas.ipynb](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20Pandas.ipynb)
   
-  **Goal:**
+  **Goal:** To apply knowledge of Python for basic operations, Pandas for data manipulation, and Matplotlib/Seaborn for visualizations. 
 
-  **Description:**
+  **Description:** The dataset represents transaction data from a retail business, specifically sales data for products sold in various stores. It contains multiple tables that provide insights into sales, invoices, and products. My tasks included loading the dataset, performing EDA, identifying any outliers, and visualising the results.
 
-  **Skills:**
+  **Skills:** Data cleaning, Data analysis, Data visualization
 
-  **Technology:**
-
-  **Results:**
+  **Technology:** Python, Pandas, Matplotlib, Seaborn
   
   **Predicting House Price with Multiple Linear Regression**
   
-  **Code:**
+  **Code:** [Predicting House Price with Multiple Linear Regression.ipynb](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%204%20-%20Predicting%20House%20Price%20with%20Multiple%20Linear%20Regression.ipynb)
   
-  **Goal:**
+  **Goal:** To perform Exploratory Data Analysis (EDA) and create a Multiple Linear Regression (MLR) model to predict the Price of a house based on various features such as Square Feet, Number of Bedrooms, Number of Bathrooms, and other factors.
 
-  **Description:**
+  **Description:** The real estate dataset contains the house prices information based on the features such as size, number of bedrooms, bathrooms. This was a group task and I was responsible to complete the step 3. I have created Multiple Linear Regression to predict the Price of the house based on the features, and to explore relationships between multiple variables and house prices. I have split the data into a training set and a testing set, fit the model, evaluated its performance using RMSE, and provided insights from the visualisation.
 
-  **Skills:**
+  **Skills:** data cleaning, data analysis, correlation matrices, data visualization
 
-  **Technology:**
+  **Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, scikit-learn.
 
-  **Results:**
+  **Gaming-Data-Analysis**
+  
+  **Code:** [Games - Revenue and Publisher Insights.sql](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Games%20-%20Revenue%20and%20Publisher%20Insights.sql)
+
+  **Report:**
+  
+  **Description:** The purpose of this analysis is to examine the company's game performance by analyzing key metrics such as revenue, customer reviews, genres, publisher insights and player engagement. The analysis aims to identify trends and patterns that can help understand what contributes to a game's success and improve future business decisions in game development, marketing, and player experience improvement. This was a group task, and I have worked on the revenue and publisher insights and also responsible of working on consolidated sections into report, editing and formatting it.
+  
+  **Skills:** Joining methods, data visualization, providing insights
+
+  **Technology:** SQL Server
+
+  **Sales Dashboard and Data Visualisation**
+  
+  **Code:** 
+  
+  **Description:** Analyse sales data and communicate findings through interactive visualisations and reporting. The project was completed collaboratively. The dashboard pages highlighted below represent my individual contribution.
+  
+
+  
 
   
