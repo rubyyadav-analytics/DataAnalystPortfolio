@@ -31,7 +31,7 @@ I'm now transitioning into data analytics and looking forward to applying my tec
     
          - Sales Dashboard and Data Visualisation
            
-            - Overall Sales Performance Dashboard
+            - [Overall Sales Performance Dashboard](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Overall_Sales_Performance.png)
              
             - YTD Sales Dashboard
              
