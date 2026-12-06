@@ -12,7 +12,7 @@ I'm now transitioning into data analytics and looking forward to applying my tec
 
 ## Table of Contents
 
-   - ### About Me
+   - About Me
   
    - Course Projects & Missions
 
