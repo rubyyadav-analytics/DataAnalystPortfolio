@@ -10,7 +10,7 @@ My previous professional experience is in Quality Analysis and Project Managemen
 
 I'm now transitioning into data analytics and looking forward to applying my technical skills and previous professional experience in a Data Analyst role.
 
-**Table of Contents**
+📑**Table of Contents**
 
   - About Me
   
@@ -27,23 +27,19 @@ I'm now transitioning into data analytics and looking forward to applying my tec
          - [Gaming-Data-Analysis](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Games%20-%20Revenue%20and%20Publisher%20Insights.sql)
 
 
-       - POWER BI
+       - Power BI
     
          - Sales Dashboard and Data Visualisation
            
             - [Overall Sales Performance Dashboard](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Overall_Sales_Performance.png)
              
-            - YTD Sales Dashboard
-             
-            - Data Model
+            - [YTD Sales Dashboard](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/YTD%20Performance%20%26%20Comparison.png)
        
-  - Education
+  🎓**Education**
      
-  - Contact
+  📫 **Contact**
 
-**Technical Skills**
-
-**Data Analysis & Visualisation**
+🛠️**Technical Skills**
 
   - Excel
   - Power BI
