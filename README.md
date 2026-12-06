@@ -10,8 +10,6 @@ My previous professional experience is in Quality Analysis and Project Managemen
 
 I'm now transitioning into data analytics and looking forward to applying my technical skills and previous professional experience in a Data Analyst role.
 
-[Ruby Yadav_CV.pdf](https://github.com/user-attachments/files/35908951/Ruby.Yadav_CV.pdf)
-
 **Table of Contents**
 
   - About Me
