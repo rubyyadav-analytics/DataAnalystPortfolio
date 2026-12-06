@@ -29,7 +29,13 @@ I'm now transitioning into data analytics and looking forward to applying my tec
 
        - POWER BI
     
-         -  Sales Dashboard and Data Visualisation
+         - Sales Dashboard and Data Visualisation
+           
+            - Overall Sales Performance Dashboard
+             
+            - YTD Sales Dashboard
+             
+            - Data Model
        
   - Education
      
