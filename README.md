@@ -113,11 +113,13 @@ Functions
   **Description:** This project was completed collaboratively as part of my Data Analytics studies. My individual dashboard contribution focused on Analyse overall sales data and Year-To-Date (YTD) Sales performance and comparison. This includes communicating findings through interactive visualisations and reporting. The project was completed collaboratively. The dashboard pages highlighted below represent my individual contribution.
 
   **Overall Sales Performance:**
-  ![Overall_Sales_Performance.png]
+  ![Overall_Sales_Performance.png](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Overall_Sales_Performance.png)
   
   **YTD Performance & Comparison:**
+  ![YTD Performance & Comparison.png](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/YTD%20Performance%20%26%20Comparison.png)
 
   **Model_view:**
+  ![Model_view.png](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Model_view.png)
 
   **Skills:** Data Modelling, Data Visualization
 
