@@ -10,10 +10,9 @@ My previous professional experience is in Quality Analysis and Project Managemen
 
 I'm now transitioning into data analytics and looking forward to applying my technical skills and previous professional experience in a Data Analyst role.
 
- Table of Contents
----
+## Table of Contents
 
-   - About Me
+   - ### About Me
   
    - Course Projects & Missions
 
