@@ -130,7 +130,9 @@ Functions
 
   **Model_view:**
 
-  **Technology:** Azure SQL Database, Power BI, 
+  **Skills:** Data Modelling, Data Visualization
+
+  **Technology:** Azure SQL Database, Power BI, Power Query, DAX
   
 
   
