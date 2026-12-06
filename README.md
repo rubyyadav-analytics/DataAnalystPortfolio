@@ -110,7 +110,7 @@ Functions
   
   **Code:** [Games - Revenue and Publisher Insights.sql](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Games%20-%20Revenue%20and%20Publisher%20Insights.sql)
 
-  **Report:**
+  **Report:** [Games_Report.docx](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Games_Report.docx)
   
   **Description:** The purpose of this analysis is to examine the company's game performance by analyzing key metrics such as revenue, customer reviews, genres, publisher insights and player engagement. The analysis aims to identify trends and patterns that can help understand what contributes to a game's success and improve future business decisions in game development, marketing, and player experience improvement. This was a group task, and I have worked on the revenue and publisher insights and also responsible of working on consolidated sections into report, editing and formatting it.
   
