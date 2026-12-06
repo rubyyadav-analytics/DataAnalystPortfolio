@@ -69,18 +69,20 @@ Here are some ideas to get you started:
 Data structures
 Conditional logic
 Functions
+
+  **Technology:** Python, Microsoft Fabric
   
   **Exploring and Analysing Data with Pandas**
   
   **Code:** [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb)
 
- **Goal:** To perform Exploratory Data Analysis (EDA) and basic data manipulation using Pandas.
+  **Goal:** To perform Exploratory Data Analysis (EDA) and basic data manipulation using Pandas.
 
   **Description:** The dataset contains information about employees. Performed exploratory data analysis to understand the dataset. Applied various data transformation techniques, including handling missing values, filtering, to identify patterns and investigate relationships within the data.
 
   **Skills:** Dataframe manipulation, data cleaning, data analysis, data transformation
 
-  **Technology:** Python, Pandas
+  **Technology:** Python, Pandas, Microsoft Fabric
 
   **Exploratory Data Analysis (EDA) with Pandas**
   
@@ -92,7 +94,7 @@ Functions
 
   **Skills:** Data cleaning, Data analysis, Data visualization
 
-  **Technology:** Python, Pandas, Matplotlib, Seaborn
+  **Technology:** Python, Pandas, Matplotlib, Seaborn, Microsoft Fabric
   
   **Predicting House Price with Multiple Linear Regression**
   
@@ -104,7 +106,7 @@ Functions
 
   **Skills:** data cleaning, data analysis, correlation matrices, data visualization
 
-  **Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, scikit-learn.
+  **Technology:** Python, Pandas, Numpy, Seaborn, Matplotlib, scikit-learn, Microsoft Fabric
 
   **Gaming-Data-Analysis**
   
@@ -116,17 +118,21 @@ Functions
   
   **Skills:** Joining methods, data visualization, providing insights
 
-  **Technology:** SQL Database
+  **Technology:** SQL Server
 
   **Sales Dashboard and Data Visualisation:**
+
+   **Code:** [Overall Sales and YTD Sales Performance.pbix](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Overall%20Sales%20and%20YTD%20Sales%20Performance.pbix)
+  
+  **Description:** This project was completed collaboratively as part of my Data Analytics studies. My individual dashboard contribution focused on Analyse overall sales data and Year-To-Date (YTD) Sales performance and comparison. This includes communicating findings through interactive visualisations and reporting. The project was completed collaboratively. The dashboard pages highlighted below represent my individual contribution.
 
   **YTD Performance & Comparison:**
 
   **Model_view:**
+
+  **Technology:** Azure SQL Database, Power BI, 
   
-  **Code:** 
-  
-  **Description:** Analyse sales data and communicate findings through interactive visualisations and reporting. The project was completed collaboratively. The dashboard pages highlighted below represent my individual contribution.
+
   
 
   
