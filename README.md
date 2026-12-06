@@ -20,7 +20,7 @@ I'm now transitioning into data analytics and looking forward to applying my tec
 
      - Python
         - Mission 1 - [Data Structures and Creating Functions in Python](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%201%20-%20Data%20Structures%20and%20Creating%20Functions%20in%20Python.ipynb)
-        - Mission 2 - [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb).
+        - Mission 2 - [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav0490-ops/rubyyahttps://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20the%20Sales%20Dataset%20using%20Pandas%20and%20Matplotlib_Seaborn.ipynbdav0490-ops/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb).
         - Mission 3 - Exploratory Data Analysis (EDA) with the Sales Dataset using Pandas and Matplotlib_Seaborn
         - Mission 4 - Predicting House Price with Multiple Linear Regression
   
