@@ -14,22 +14,22 @@ I'm now transitioning into data analytics and looking forward to applying my tec
 
   - About Me
   
-  - Course Projects & Missions
+   - Course Projects & Missions
 
-     - Python
-        - [Data Structures and Creating Functions in Python](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%201%20-%20Data%20Structures%20and%20Creating%20Functions%20in%20Python.ipynb)
-        - [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb)
-        - [Exploratory Data Analysis (EDA) with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20Pandas.ipynb)
-        - Predicting House Price with Multiple Linear Regression
+       - Python
+         - [Data Structures and Creating Functions in Python](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%201%20-%20Data%20Structures%20and%20Creating%20Functions%20in%20Python.ipynb)
+         - [Exploring and Analysing Data with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%202%20-%20Exploring%20and%20Analyzing%20Data%20with%20Pandas.ipynb)
+         - [Exploratory Data Analysis (EDA) with Pandas](https://github.com/rubyyadav0490-ops/rubyyadav0490-ops/blob/main/Mission%203%20-%20Exploratory%20Data%20Analysis%20(EDA)%20with%20Pandas.ipynb)
+         - Predicting House Price with Multiple Linear Regression
   
-  - SQL
+       - SQL
 
-    -Gaming-Data-Analysis
+         - [Gaming-Data-Analysis](https://github.com/rubyyadav-analytics/DataAnalystPortfolio/blob/main/Games%20-%20Revenue%20and%20Publisher%20Insights.sql)
 
 
-  - POWER BI
-  - 
-     -  Sales Dashboard and Data Visualisation
+       - POWER BI
+    
+         -  Sales Dashboard and Data Visualisation
        
   - Education
      
