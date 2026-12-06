@@ -33,9 +33,9 @@ I'm now transitioning into data analytics and looking forward to applying my tec
             - Overall Sales Performance Dashboard
             - YTD Sales Dashboard
        
- ## Education
+     - Education
      
- ## Contact
+     - Contact
 
   
  ## Course Projects & Missions
