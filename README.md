@@ -116,9 +116,13 @@ Functions
   
   **Skills:** Joining methods, data visualization, providing insights
 
-  **Technology:** SQL Server
+  **Technology:** SQL Database
 
-  **Sales Dashboard and Data Visualisation**
+  **Sales Dashboard and Data Visualisation:**
+
+  **YTD Performance & Comparison:**
+
+  **Model_view:**
   
   **Code:** 
   
