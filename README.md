@@ -27,7 +27,12 @@ I'm now transitioning into data analytics and looking forward to applying my tec
   - SQL
 
     -Gaming-Data-Analysis
-    
+
+
+  - POWER BI
+  - 
+     -  Sales Dashboard and Data Visualisation
+       
   - Education
      
   - Contact
